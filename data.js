@@ -135,13 +135,6 @@ const dashboardData = [
 ];
 const historyData = [
   {
-    "timestamp": "2026-12-10T01:04:11.194Z",
-    "A": 44,
-    "A_amount": 6270,
-    "B": 31,
-    "B_amount": 3960
-  },
-  {
     "timestamp": "2026-12-10T07:04:21.238Z",
     "A": 46,
     "A_amount": 6540,
@@ -339,6 +332,13 @@ const historyData = [
   },
   {
     "timestamp": "2026-12-25T07:04:18.995Z",
+    "A": 39,
+    "A_amount": 5820,
+    "B": 36,
+    "B_amount": 5010
+  },
+  {
+    "timestamp": "2026-12-26T01:04:35.994Z",
     "A": 39,
     "A_amount": 5820,
     "B": 36,
